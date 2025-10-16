@@ -1,0 +1,53 @@
+Q1:
+
+In an immigration or asylum process, an automated system that misidentifies the language of a submitted document could apply the wrong translation engine.
+This could garble the applicant's testimony or legal arguments, rendering them nonsensical or altering critical facts.
+As a result, a legitimate claim could be unjustly denied, potentially leading to the applicant being deported to a dangerous situation.
+
+在处理移民或政治庇护申请时，如果自动系统错误识别了申请者所提交文档的语言，就可能会调用错误的翻译引擎。
+这会导致申请者的证词或法律论据被曲解，使其内容变得不知所云或篡改关键事实。
+最终，一个本应合法的申请可能因此被不公正地驳回，导致申请人被遣返回危险的境地。
+
+Q2:
+
+Plan 1: Recruit a diverse team of native speakers or linguistic experts, each specializing in a few of the tool's 200 supported languages.
+They would be tasked with manually reviewing a sample of texts and then validating the tool's output against their expert knowledge.
+Plan 2: For languages with readily available, verified corpora, implement an automated testing pipeline to run the tool on massive datasets.
+This would allow for the automated generation of performance metrics across a large, well-defined subset of languages.
+
+方案一：招募一支由不同母语使用者或语言学专家组成的团队，每人专注于该工具支持的 200 种语言中的几种。
+他们负责手动审查并校正部分测试文本，然后用他们的专业知识来验证工具的输出结果。
+方案二：对于拥有易于获取、且经过验证的语料库的语言，建立一个自动化测试流程，让工具在大规模数据集上运行。
+这将使得我们能够在一个庞大、定义明确的语言子集上自动生成性能指标。
+
+Q3:
+
+The expert validation plan provides a much higher level of confidence in the accuracy of the test data itself,
+as it relies on human judgment to navigate the social and political complexities of language and directly addresses the issue of flawed source texts.
+In contrast, the automated plan offers superior scalability and reproducibility, allowing the team to quickly test millions of texts and generate objective performance metrics.
+
+专家验证方案能直接解决数据质量和模糊性问题，因为人类的判断能够处理语言背后复杂的社会和政治因素。
+这确保了测试数据本身是准确的，而非基于有缺陷的来源。
+相比之下，自动化方案具有更强的可扩展性和可重复性，使团队能够快速在大规模数据集上运行测试并生成客观的性能指标。
+
+Q4:
+
+I would choose the expert validation plan.
+It directly addresses the fundamental challenge of unreliable source data and ambiguous language labels,
+which makes the metrics from the automated plan less meaningful.
+
+我会选择专家验证方案。该方案直接解决了源数据不可靠和语言标签模糊的核心挑战，这些问题会降低自动化方案所生成指标的意义。
+
+Q5:
+
+I would only release the program if its intended use cases are not mission-critical,
+such as for personal use or general text analysis. To responsibly communicate its limitations,
+I would clearly publish the list of supported languages and the specific performance metrics for each, based on the automated testing plan.
+I would also add prominent disclaimers about its potential unreliability for low-resource languages or politically sensitive dialects.
+Users would be advised not to use the tool for life-or-death or legally binding situations without human verification.
+
+在决定是否向大众发布该程序时，我会仔细评估其预期用途。
+如果该工具并非用于关键任务，例如仅供个人使用或一般文本分析，那么在明确告知其局限性的前提下，可以考虑发布。
+为了负责任地传达其能力和局限性，我将清晰公布支持的语言列表，并提供每种语言的具体性能指标。
+同时，我会添加醒目的免责声明，指出该工具可能难以处理低资源语言或存在政治争议的方言。
+此外，应提醒用户不要将本工具单独用于涉及生命或法律事务等关键情境，而必须进行人工验证。
